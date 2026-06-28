@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weinhof Johannes | One-Pager Layout</title>
+    <meta name="description" content="Authentische Weine aus unserer Region - mit Liebe ausgewählt und mit Herz serviert.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS (Stable v3.4 CDN) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#11234b', // Primary dark blue
+                            light: '#f5f5f5',
+                            accent: '#c8a97e', // Subtle gold/bronze for highlights
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    backgroundImage: {
+                        'hero-pattern': "linear-gradient(rgba(17, 35, 75, 0.7), rgba(17, 35, 75, 0.7)), url('https://images.unsplash.com/photo-1595988583495-23c2aeb3b207?ixlib=rb-4.0.3&auto=format&fit=crop&w=1080&q=60&auto=format')",
+                        'parallax': "url('https://images.unsplash.com/photo-1523450989392-f0b4a4cbccda?ixlib=rb-4.0.3&auto=format&fit=crop&w=1080&q=60&auto=format')",
+                        'contact-pattern': "url('https://images.unsplash.com/photo-1606822234057-0744cc35d55b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80')"
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .heading-primary {
+                @apply font-serif text-brand-blue tracking-wide;
+            }
+            .text-body {
+                @apply font-sans text-gray-600 leading-relaxed font-light;
+            }
+            .btn-primary {
+                @apply bg-brand-blue text-white px-8 py-3 text-sm font-medium tracking-wider hover:bg-opacity-90 transition-all duration-300 inline-flex items-stretch;
+            }
+            .logo-placeholder {
+                @apply font-serif text-xl tracking-widest text-center leading-tight;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800 bg-white">
+
+    <!-- Navbar & Hero Section -->
+    <header class="relative bg-hero-pattern bg-cover bg-center bg-no-repeat min-h-[90vh] flex flex-col pt-6 pb-20 justify-between">
+        <nav class="container mx-auto px-6 lg:px-16 flex justify-between items-start text-white">
+            <div class="logo-placeholder">
+                <span class="block text-2xl font-semibold">WEINHOF</span>
+                <span class="block text-sm tracking-[0.3em]">JOHANNES</span>
+            </div>
+            
+            <div class="flex items-center gap-6 text-sm uppercase tracking-wider h-8 mt-2">
+                <a href="#" class="hover:text-gray-300">EN <span class="px-1">|</span> DE</a>
+                <a href="#" class="hover:text-gray-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+                    </svg>
+                </a>
+                <button class="hover:text-gray-300 flex flex-col gap-1.5">
+                    <span class="w-6 h-0.5 bg-white block"></span>
+                    <span class="w-6 h-0.5 bg-white block"></span>
+                    <span class="w-6 h-0.5 bg-white block"></span>
+                </button>
+            </div>
+        </nav>
+
+        <div class="text-center text-white px-6 mt-20 max-w-4xl mx-auto">
+            <h1 class="font-serif text-5xl md:text-7xl lg:text-8xl tracking-wide uppercase mb-6 drop-shadow-lg">Willkommen</h1>
+            <h2 class="text-lg md:text-xl font-light uppercase tracking-[0.2em] mb-4">Auf dem Weinhof Johannes</h2>
+            <p class="font-light italic text-sm md:text-base opacity-90 max-w-xl mx-auto">
+                Authentische Weine aus unserer Region – mit Liebe ausgewählt und mit Herz serviert.
+            </p>
+        </div>
+        
+        <div class="absolute bottom-0 left-1/2 -translate-x-1/2 translate-y-1/2 bg-brand-blue rounded-full p-4 text-white shadow-lg cursor-pointer hover:bg-white hover:text-brand-blue transition-colors">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+            </svg>
+        </div>
+    </header>
+
+    <!-- Intro Text Section -->
+    <section class="py-24 text-center px-6 relative">
+        <div class="max-w-3xl mx-auto">
+            <p class="text-body text-lg md:text-xl font-medium text-gray-800">
+                Der Weinhof Johannes liegt im charmanten Steinbach bei Ottweiler und steht für regionale Weine, 
+                persönliche Beziehungen und herzliche Gastfreundschaft. Wir wählen unsere Weine sorgfältig aus 
+                familiengeführten Weingütern im Umkreis von 100 km – darunter Mosel, Nahe und Pfalz – aus und laden 
+                Sie ein, in unserer gemütlichen Scheune und bei geselligen Veranstaltungen neue Lieblingsweine zu entdecken.
+            </p>
+            <div class="mt-12">
+                <a href="#" class="btn-primary">Jetzt Weine Entdecken &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section class="container mx-auto px-6 lg:px-16 py-16 flex flex-col lg:flex-row gap-16 items-center">
+        <div class="lg:w-1/2">
+            <h4 class="text-sm font-sans tracking-[0.2em] uppercase text-gray-400 mb-4">Unsere Philosophie</h4>
+            <h3 class="text-4xl md:text-5xl heading-primary mb-8 leading-tight">Regionale Wurzeln.<br>Persönliche Verbindung.</h3>
+            <p class="text-body text-base">
+                Im Weinhof Johannes ist Wein mehr als nur ein Getränk – es geht um Geschichten, gemeinsame Momente und 
+                Qualität, die in der Region und den Menschen dahinter verwurzelt ist. Wir bieten ausschließlich Weine aus 
+                einem Umkreis von 100 km an und bieten eine regionale Auswahl an Mosel-Rieslingen, Nahe-Burgundern und 
+                lebendigen Pfälzer Klassikern. Regelmäßige Verkostungen und Scheunenfeste machen unsere Gäste nicht 
+                nur zu Kunden, sondern zu Freunden.
+            </p>
+        </div>
+        <div class="lg:w-1/2 grid grid-cols-2 gap-4">
+            <div class="flex flex-col gap-4">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1572913017567-02f06558ce7a?w=400&q=60&auto=format&fit=crop" class="w-full h-64 object-cover" alt="Winemaker portrait">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1540324155974-752320b92c21?w=400&q=60&auto=format&fit=crop" class="w-full h-48 object-cover" alt="Pouring wine">
+            </div>
+            <div class="flex flex-col gap-4 pt-12">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1596701048698-3351ec1039da?w=400&q=60&auto=format&fit=crop" class="w-full h-48 object-cover" alt="Wine tasting seating">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1493010168393-27e1694f4c7d?w=400&q=60&auto=format&fit=crop" class="w-full h-64 object-cover" alt="Enjoying wine">
+            </div>
+        </div>
+    </section>
+
+    <!-- Parallax Divider -->
+    <section class="h-[40vh] md:h-[60vh] bg-parallax bg-cover bg-center bg-fixed w-full mt-10"></section>
+
+    <!-- Partner Title -->
+    <section class="py-24 text-center px-6">
+        <h4 class="text-sm font-sans tracking-[0.2em] uppercase text-gray-400 mb-4">Unsere Partnerwinzer</h4>
+        <h3 class="text-3xl md:text-5xl heading-primary leading-tight max-w-2xl mx-auto">
+            Vier Regionen. Vier Charaktere. Ein Weinhof.
+        </h3>
+        <p class="text-body mt-6 max-w-xl mx-auto italic">
+            Entdecken Sie die leidenschaftlichen Winzer und ihre außergewöhnlichen Weine, 
+            sorgfältig für Sie ausgewählt aus den Regionen Mosel, Nahe und Pfalz.
+        </p>
+    </section>
+
+    <!-- Partner 1: Michael Biewers -->
+    <section class="container mx-auto px-6 lg:px-16 py-10">
+        <div class="flex flex-col md:flex-row gap-12 items-end mb-12">
+            <div class="md:w-1/2">
+                <h4 class="text-sm font-sans tracking-[0.2em] uppercase text-gray-400 mb-2">Weingut</h4>
+                <h3 class="text-4xl md:text-5xl heading-primary mb-2">MICHAEL BIEWERS</h3>
+                <h5 class="text-lg italic text-brand-blue mb-6">Tawern-Fellerich, Mosel</h5>
+                <p class="text-body">
+                    Das Familienweingut Biewers produziert seit Generationen authentische Moselweine. Michael Biewers, mit 
+                    seinem Hintergrund in Weinbau und Oenologie, legt Wert auf nachhaltige Praktiken und regionale Sorten. 
+                    Seine enge Verbindung zu Johannes Hoob besteht seit der Gründung des Weinhofs Johannes und macht ihn zu 
+                    einem vertrauenswürdigen Partner und Freund. 
+                </p>
+            </div>
+            <div class="md:w-1/2 text-center md:pl-12 pb-6">
+                <span class="font-serif text-6xl text-brand-blue opacity-20 block mb-2 leading-none">"</span>
+                <p class="font-serif text-2xl md:text-3xl text-brand-blue italic leading-snug">
+                    Partner, Berater und Freund seit dem ersten Tag.
+                </p>
+                <div class="mt-4 text-xs tracking-widest text-gray-400 uppercase">Das Familiengeführte<br>Weingut Biewers</div>
+            </div>
+        </div>
+        
+        <!-- Image Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-16">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1593685419992-a9b01ddc584a?w=600&q=60&auto=format&fit=crop" class="w-full h-80 object-cover" alt="Vineyard">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1622378345759-9944a17ce3da?w=600&q=60&auto=format&fit=crop" class="w-full h-80 object-cover" alt="Family">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1565538059714-3d7790b1fc3f?w=600&q=60&auto=format&fit=crop" class="w-full h-80 object-cover" alt="Leaves">
+        </div>
+    </section>
+
+    <!-- Product Showcase 1 -->
+    <section class="bg-gray-100 py-16">
+        <div class="container mx-auto px-6 text-center">
+            <h3 class="heading-primary text-2xl mb-12">Frischer Elbling Und Ausdrucksstarke Burgunder</h3>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-5xl mx-auto">
+                <!-- Bottle Item -->
+                <div class="flex flex-col items-center">
+                    <img loading="lazy" src="https://i.ibb.co/L6V23Zz/wine-white-bottle.png" class="h-64 object-contain mb-[-30px] z-10" alt="Wine bottle" onerror="this.src='https://images.unsplash.com/photo-1584916201218-f4242ceb4809?w=300&auto=format&fit=crop'; this.className='h-64 object-cover w-16 mb-4'">
+                    <div class="bg-brand-blue text-white p-4 w-full text-left relative z-0 pl-16">
+                        <div class="absolute -left-2 top-4 w-12 h-12 bg-white text-brand-blue flex items-center justify-center font-bold text-xl">Є</div>
+                        <h4 class="font-bold text-sm">Elbling Trocken</h4>
+                        <p class="text-xs text-gray-300">2024</p>
+                    </div>
+                </div>
+                <div class="flex flex-col items-center">
+                    <img loading="lazy" src="https://i.ibb.co/L6V23Zz/wine-white-bottle.png" class="h-64 object-contain mb-[-30px] z-10" alt="Wine bottle" onerror="this.src='https://images.unsplash.com/photo-1584916201218-f4242ceb4809?w=300&auto=format&fit=crop'; this.className='h-64 object-cover w-16 mb-4'">
+                    <div class="bg-brand-blue text-white p-4 w-full text-left relative z-0 pl-16">
+                        <div class="absolute -left-2 top-4 w-12 h-12 bg-white text-brand-blue flex items-center justify-center font-bold text-xl">S</div>
+                        <h4 class="font-bold text-sm">Sauvignon Blanc</h4>
+                        <p class="text-xs text-gray-300">Trocken 2023</p>
+                    </div>
+                </div>
+                <div class="flex flex-col items-center">
+                    <img loading="lazy" src="https://i.ibb.co/L6V23Zz/wine-white-bottle.png" class="h-64 object-contain mb-[-30px] z-10" alt="Wine bottle" onerror="this.src='https://images.unsplash.com/photo-1584916201218-f4242ceb4809?w=300&auto=format&fit=crop'; this.className='h-64 object-cover w-16 mb-4'">
+                    <div class="bg-brand-blue text-white p-4 w-full text-left relative z-0 pl-16">
+                        <h4 class="font-bold text-sm">Piepmatz Sommer-Cuvée</h4>
+                        <p class="text-xs text-gray-300">2023</p>
+                    </div>
+                </div>
+                <div class="flex flex-col items-center">
+                    <img loading="lazy" src="https://i.ibb.co/L6V23Zz/wine-white-bottle.png" class="h-64 object-contain mb-[-30px] z-10" alt="Wine bottle" onerror="this.src='https://images.unsplash.com/photo-1584916201218-f4242ceb4809?w=300&auto=format&fit=crop'; this.className='h-64 object-cover w-16 mb-4'">
+                    <div class="bg-brand-blue text-white p-4 w-full text-left relative z-0 pl-16">
+                        <h4 class="font-bold text-sm">Elena Rosé</h4>
+                        <p class="text-xs text-gray-300">2023</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partner 2: Alexander Loersch -->
+    <section class="container mx-auto px-6 lg:px-16 py-10 mt-12">
+        <div class="flex flex-col-reverse md:flex-row gap-12 items-end mb-12">
+            <div class="md:w-1/2 text-center md:pr-12 md:pl-12 pb-6 md:border-r border-gray-200">
+                <span class="font-serif text-6xl text-brand-blue opacity-20 block mb-2 leading-none">"</span>
+                <p class="font-serif text-2xl md:text-3xl text-brand-blue italic leading-snug">
+                    Der Sommerliebling unserer Gäste.
+                </p>
+                <div class="mt-4 text-xs tracking-widest text-gray-400 uppercase">Das Familiengeführte<br>Weingut Alexander Loersch</div>
+            </div>
+            <div class="md:w-1/2">
+                <h4 class="text-sm font-sans tracking-[0.2em] uppercase text-gray-400 mb-2">Weingut</h4>
+                <h3 class="text-4xl md:text-5xl heading-primary mb-2">ALEXANDER LOERSCH</h3>
+                <h5 class="text-lg italic text-brand-blue mb-6">Leiwen, Mosel</h5>
+                <p class="text-body">
+                    Das renommierte Weingut Loersch, eingebettet in die idyllische Region Leiwen, ist seit Generationen 
+                    im Familienbesitz. Alexander Loersch wird für sein kompromissloses Qualitätsbewusstsein gefeiert. 
+                    Seine Partnerschaft mit dem Weinhof Johannes begann, als Johannes einen unverwechselbaren Riesling 
+                    suchte. Heute sind die Weine von Loersch ein Eckpfeiler unseres Angebots.
+                </p>
+            </div>
+        </div>
+        
+        <!-- Image Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-4">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?w=400&q=60&auto=format&fit=crop" class="w-full h-72 object-cover col-span-1" alt="Sky">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1596701048698-3351ec1039da?w=400&q=60&auto=format&fit=crop" class="w-full h-72 object-cover col-span-1" alt="People sitting">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1622378345759-9944a17ce3da?w=1000&auto=format&fit=crop" class="w-full h-72 object-cover col-span-2" alt="Harvest">
+        </div>
+    </section>
+
+    <!-- Order Section -->
+    <section class="py-16 mb-24 relative">
+        <div class="container mx-auto px-6 text-center mb-10">
+            <h4 class="text-sm font-sans tracking-[0.2em] uppercase text-gray-400 mb-4">Bestellvorgang</h4>
+            <h3 class="heading-primary text-3xl md:text-4xl">Bestellen Sie Ihre Favoriten Ganz Einfach</h3>
+            <p class="text-body mt-4 text-sm">
+                Unsere Vinothek wird derzeit renoviert – Ihre Lieblingsweine sind jedoch nur eine Nachricht entfernt!
+            </p>
+        </div>
+
+        <div class="container mx-auto px-4 lg:px-6">
+            <div class="flex flex-col md:flex-row shadow-2xl max-w-5xl mx-auto overflow-hidden rounded">
+                <!-- Left Form -->
+                <div class="md:w-1/2 bg-brand-blue text-white p-10 flex flex-col justify-center">
+                    <div class="flex justify-center mb-6">
+                        <div class="logo-placeholder text-xl">
+                            <span class="block">WEINHOF</span>
+                            <span class="block text-[0.6rem] tracking-[0.3em]">JOHANNES</span>
+                        </div>
+                    </div>
+                    
+                    <h4 class="mb-6 font-semibold">Sie können bestellen per:</h4>
+                    
+                    <ul class="space-y-4 mb-8 text-sm font-light">
+                        <li class="flex items-start gap-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 mt-0.5"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 1.5H8.25A2.25 2.25 0 0 0 6 3.75v16.5a2.25 2.25 0 0 0 2.25 2.25h7.5A2.25 2.25 0 0 0 18 20.25V3.75a2.25 2.25 0 0 0-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3" /></svg>
+                            <span><strong>WhatsApp:</strong> Senden Sie uns Ihr Bestellformular oder Ihre Weinwünsche</span>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 mt-0.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" /></svg>
+                            <span><strong>E-Mail:</strong> E-Mail-Adresse angeben</span>
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-5 h-5 mt-0.5"><path stroke-linecap="round" stroke-linejoin="round" d="M14.25 9.75v-4.5m0 4.5h4.5m-4.5 0 6-6m-3 18c-8.284 0-15-6.716-15-15V4.5A2.25 2.25 0 0 1 4.5 2.25h1.372c.516 0 .966.351 1.091.852l1.106 4.423c.11.44-.054.902-.417 1.173l-1.293.97a1.062 1.062 0 0 0-.38 1.21 12.035 12.035 0 0 0 7.143 7.143c.441.162.928-.004 1.21-.38l.97-1.293a1.125 1.125 0 0 1 1.173-.417l4.423 1.106c.5.125.852.575.852 1.091V19.5a2.25 2.25 0 0 1-2.25 2.25h-2.25Z" /></svg>
+                            <span><strong>Telefonische Bestellung:</strong> Nummer angeben</span>
+                        </li>
+                    </ul>
+
+                    <div class="mt-4 flex w-full h-12 bg-white text-gray-800">
+                        <input type="email" placeholder="Ihre Nachricht..." class="flex-1 px-4 outline-none text-sm bg-transparent">
+                        <button class="bg-black text-white px-6 text-sm font-semibold uppercase hover:bg-gray-800 transition-colors">Absenden &rarr;</button>
+                    </div>
+                </div>
+                <!-- Right Image -->
+                <div class="md:w-1/2 bg-contact-pattern bg-cover bg-center h-[500px] md:h-auto"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Sections -->
+    <section class="container mx-auto px-6 py-10 mb-16 text-center">
+        <h4 class="text-sm font-sans tracking-[0.2em] uppercase text-gray-400 mb-4">Kontakte</h4>
+        <h3 class="heading-primary text-3xl md:text-4xl mb-4">Folgen Sie Uns Und Bleiben Sie Auf Dem Laufenden</h3>
+        <p class="text-body text-sm mb-12">Informationen zu aktuellen Öffnungszeiten, Scheunenverkauf und Veranstaltungen</p>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-5xl mx-auto mb-10">
+            <div class="overflow-hidden aspect-square"><img loading="lazy" src="https://images.unsplash.com/photo-1596701048698-3351ec1039da?w=400&h=400&q=60&fit=crop" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="Insta 1"></div>
+            <div class="overflow-hidden aspect-square"><img loading="lazy" src="https://images.unsplash.com/photo-1542840410-dedfcbd57f20?w=400&h=400&q=60&fit=crop" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="Insta 2"></div>
+            <div class="overflow-hidden aspect-square"><img loading="lazy" src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=400&h=400&q=60&fit=crop" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="Insta 3"></div>
+            <div class="overflow-hidden aspect-square relative group">
+                <img loading="lazy" src="https://images.unsplash.com/photo-1622378345759-9944a17ce3da?w=400&h=400&q=60&fit=crop" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" alt="Insta 4">
+                <div class="absolute inset-0 bg-brand-blue bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                    <span class="text-white text-3xl font-serif">@weinhof</span>
+                </div>
+            </div>
+        </div>
+
+        <a href="#" class="btn-primary inline-flex">Weitere News &rarr;</a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-blue text-white pt-16 pb-8">
+        <div class="container mx-auto px-6 lg:px-16 grid grid-cols-1 md:grid-cols-4 gap-10 border-b border-gray-700 pb-12 mb-8">
+            
+            <div class="col-span-1">
+                <div class="logo-placeholder text-left mb-6">
+                    <span class="block text-2xl">WEINHOF</span>
+                    <span class="block text-sm tracking-[0.3em]">JOHANNES</span>
+                </div>
+                <p class="text-xs text-brand-light font-light leading-relaxed pr-6">
+                    Der Weinhof Johannes ist ein familiengeführtes Weingut in Steinbach (Saarland) und bietet in 
+                    familiärer Atmosphäre hochwertige Weine von Mosel, Nahe und Pfalz an.
+                </p>
+                <div class="flex gap-4 mt-6">
+                    <a href="#" class="hover:text-brand-accent transition-colors">FB</a>
+                    <a href="#" class="hover:text-brand-accent transition-colors">IG</a>
+                </div>
+            </div>
+            
+            <div>
+                <h5 class="text-base font-semibold mb-6">Öffnungszeiten</h5>
+                <ul class="text-sm font-light text-brand-light space-y-2">
+                    <li>Montag–Freitag: 13:00 - 18:00 Uhr</li>
+                    <li>Samstag: 9:00 - 16:00 Uhr</li>
+                    <li>Sonntag und Feiertage: geschlossen</li>
+                </ul>
+            </div>
+            
+            <div>
+                <h5 class="text-base font-semibold mb-6">Nützliche Links</h5>
+                <ul class="text-sm font-light text-brand-light space-y-2">
+                    <li><a href="#" class="hover:text-brand-accent">Impressum</a></li>
+                    <li><a href="#" class="hover:text-brand-accent">Datenschutz</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h5 class="text-base font-semibold mb-6">Kontaktinformationen</h5>
+                <ul class="text-sm font-light text-brand-light space-y-3">
+                    <li class="flex items-start gap-2">
+                        <span>📍</span>
+                        <span>Ottweilerstraße 6, 66564 Ottweiler-Steinbach</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span>📞</span>
+                        <span>+49 (0) 6824 12345</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span>✉️</span>
+                        <span>info@weinhof-johannes.de</span>
+                    </li>
+                    <li class="flex items-center gap-2">
+                        <span>🌐</span>
+                        <span>www.weinhof-johannes.de</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="container mx-auto px-6 lg:px-16 text-center text-xs text-gray-500 font-light">
+            &copy; 2025 Weinhof Johannes. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
